@@ -1,0 +1,5 @@
+@import '@vercel/geistcn/tailwind.css';
+@import '@vercel/geistcn/styles.css';
+
+/* Tell Tailwind to scan the geistcn package for class usage */
+@source "../node_modules/@vercel/geistcn";
